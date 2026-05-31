@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Time Live Wallpaper</string>
+    <string name="wallpaper_name">Time of Day Wallpaper</string>
+    <string name="wallpaper_description">A live wallpaper that changes its scene based on the current time of day</string>
+    <string name="set_wallpaper">Set as Wallpaper</string>
+    <string name="preview_title">Wallpaper Preview</string>
+    <string name="current_time_phase">Current phase:</string>
+</resources>
